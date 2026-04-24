@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local environment
+.env
+.env.*
+
+# Build and generated binaries
+*.exe
+*.out
+*.o
+
+# Runtime artifacts
+workspace/logs/
+workspace/solution.cpp
+workspace/solution.exe
+workspace/env_check.cpp
+workspace/env_check.exe
+
+# Private notes and local study material
+docs/
+/readme.md
+!README.md
+README.local.md
+*_private.md
+*_personal.md
